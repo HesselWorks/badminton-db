@@ -1,6 +1,6 @@
 # Static API
 
-Base: `https://hessel2333.github.io/badminton-db`
+Base: `https://hesselworks.github.io/badminton-db`
 
 All endpoints are static JSON served over HTTPS. The public API contract is `v1`.
 Read `dataVersion` before refreshing a local cache. For a fixed, reproducible
@@ -33,7 +33,7 @@ case-sensitive; product UUIDs and data-file IDs are lowercase.
 ## Example lookup
 
 ```js
-const base = "https://hessel2333.github.io/badminton-db";
+const base = "https://hesselworks.github.io/badminton-db";
 const index = await fetch(`${base}/v1/products/index.json`).then(r => r.json());
 const id = index.bySlug["victor-champion-no1"];
 const product = await fetch(`${base}/v1/products/${id}.json`).then(r => r.json());

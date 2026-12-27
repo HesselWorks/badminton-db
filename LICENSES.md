@@ -7,7 +7,7 @@
 | Image binaries, if admitted to `media/files/` | Each asset's explicit license and attribution; never automatically covered by the metadata license |
 
 Attribute original metadata curation to **BadmintonDB contributors**, link to
-<https://github.com/Hessel2333/badminton-db>, name the release you used, link to
+<https://github.com/HesselWorks/badminton-db>, name the release you used, link to
 CC BY 4.0, and indicate your changes. This applies to our contributions only;
 it does not grant rights in manufacturers' photographs, packaging graphics,
 trademarks or other third-party content, or assert exclusive rights in facts.

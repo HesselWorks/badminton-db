@@ -16,7 +16,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator, FormatChecker
 
 ROOT = Path(__file__).resolve().parents[1]
-BASE_URL = "https://hessel2333.github.io/badminton-db"
+BASE_URL = "https://hesselworks.github.io/badminton-db"
 CATEGORIES = {"racket": "球拍", "shuttlecock": "羽毛球", "shoes": "球鞋", "other": "其他"}
 OPEN_MEDIA_LICENSES = {"CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "MIT"}
 
@@ -268,7 +268,7 @@ def build(output, root=ROOT):
         write(stage / "v1/manifest.json", {"schemaVersion": 1, "dataVersion": data["manifest"]["dataVersion"], "catalogVersion": data["manifest"]["catalogVersion"], "updated": data["manifest"]["updated"],
             "counts": data["stats"], "catalog": "catalog.json", "products": "products/index.json", "brands": "brands/index.json", "media": "media/index.json", "sources": "sources/index.json", "search": "search.json", "checksums": "../checksums.json",
             "licenses": data["manifest"]["licenses"], "dataQuality": "Initial imported records are unverified; legacy prices are undated references, not current market prices."})
-        write(stage / "index.json", {"project": "BadmintonDB", "repository": "https://github.com/Hessel2333/badminton-db", "api": "v1/manifest.json", "dataVersion": data["manifest"]["dataVersion"]})
+        write(stage / "index.json", {"project": "BadmintonDB", "repository": "https://github.com/HesselWorks/badminton-db", "api": "v1/manifest.json", "dataVersion": data["manifest"]["dataVersion"]})
         checksums = {str(p.relative_to(stage)): sha(p.read_bytes()) for p in sorted(stage.rglob("*")) if p.is_file() and not p.name.startswith(".")}
         write(stage / "checksums.json", checksums)
         if output.exists():

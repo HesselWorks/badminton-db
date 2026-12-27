@@ -16,23 +16,23 @@ observations, not current retail prices. Unknown specifications remain `null`.
 The API is static JSON, published on GitHub Pages. No API key is required.
 
 ```text
-https://hessel2333.github.io/badminton-db/v1/manifest.json
-https://hessel2333.github.io/badminton-db/v1/products/index.json
-https://hessel2333.github.io/badminton-db/v1/catalog.json
-https://hessel2333.github.io/badminton-db/exports/ios/equipment_catalog.json
+https://hesselworks.github.io/badminton-db/v1/manifest.json
+https://hesselworks.github.io/badminton-db/v1/products/index.json
+https://hesselworks.github.io/badminton-db/v1/catalog.json
+https://hesselworks.github.io/badminton-db/exports/ios/equipment_catalog.json
 ```
 
 ```python
 import json
 from urllib.request import urlopen
 
-base = "https://hessel2333.github.io/badminton-db"
+base = "https://hesselworks.github.io/badminton-db"
 catalog = json.load(urlopen(base + "/v1/catalog.json"))
 victor_shuttles = [p for p in catalog["products"]
                   if p["brandId"] == "victor" and p["category"] == "shuttlecock"]
 ```
 
-For reproducible offline use, download a [tagged release](https://github.com/Hessel2333/badminton-db/releases)
+For reproducible offline use, download a [tagged release](https://github.com/HesselWorks/badminton-db/releases)
 and verify its `SHA256SUMS`. The `v1` API tracks the current data release;
 `dataVersion` identifies the dataset and `schemaVersion` identifies its contract.
 
@@ -110,5 +110,5 @@ The public-data/client-app separation is inspired by
 [AppleDB](https://github.com/littlebyteorg/appledb) and
 [Hoardware](https://apps.apple.com/us/app/hoardware-device-collection/id6806893785).
 The initial metadata was imported from the
-[badminton_tracker](https://github.com/Hessel2333/badminton_tracker) catalog;
+[badminton_tracker](https://github.com/HesselWorks/badminton_tracker) catalog;
 [migration details](docs/migration.json) record the snapshot and preserved IDs.

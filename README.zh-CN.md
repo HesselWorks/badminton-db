@@ -24,13 +24,13 @@ v0.1.0 包含 **10 个品牌、73 款装备**：46 款羽毛球、20 款球拍�
 静态 JSON API，无需 API Key：
 
 ```text
-https://hessel2333.github.io/badminton-db/v1/manifest.json
-https://hessel2333.github.io/badminton-db/v1/products/index.json
-https://hessel2333.github.io/badminton-db/v1/catalog.json
-https://hessel2333.github.io/badminton-db/exports/ios/equipment_catalog.json
+https://hesselworks.github.io/badminton-db/v1/manifest.json
+https://hesselworks.github.io/badminton-db/v1/products/index.json
+https://hesselworks.github.io/badminton-db/v1/catalog.json
+https://hesselworks.github.io/badminton-db/exports/ios/equipment_catalog.json
 ```
 
-需要固定版本或离线使用时，从 [Releases](https://github.com/Hessel2333/badminton-db/releases) 下载数据包并核对 `SHA256SUMS`。
+需要固定版本或离线使用时，从 [Releases](https://github.com/HesselWorks/badminton-db/releases) 下载数据包并核对 `SHA256SUMS`。
 
 `schemaVersion` 标识 API 结构，`dataVersion` 标识数据发布版本，`catalogVersion` 用于兼容现有 iOS 目录升级。`v1` API 随最新数据更新；历史版本以 Release 为准。
 

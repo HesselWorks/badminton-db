@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://hessel2333.github.io/badminton-db/schemas/brand.schema.json",
+  "$id": "https://hesselworks.github.io/badminton-db/schemas/brand.schema.json",
   "title": "BadmintonDB brand",
   "type": "object",
   "properties": {

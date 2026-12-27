@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://hessel2333.github.io/badminton-db/schemas/manifest.schema.json",
+  "$id": "https://hesselworks.github.io/badminton-db/schemas/manifest.schema.json",
   "title": "BadmintonDB manifest",
   "type": "object",
   "properties": {
